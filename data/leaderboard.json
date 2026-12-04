@@ -18,23 +18,23 @@
     40
   ],
   "boardSize": 25,
-  "totalWagered": 67303.19,
+  "totalWagered": 67920.27,
   "playerCount": 34,
-  "cacheUpdatedAt": "2026-12-03 22:02:51",
-  "updatedAt": "2026-12-03T22:02:51.661Z",
+  "cacheUpdatedAt": "2026-12-04 00:53:40",
+  "updatedAt": "2026-12-04T00:53:40.557Z",
   "entries": [
     {
       "rank": 1,
       "masked": "Mo*****04",
       "hash": "3b150715fb4b4163",
-      "wagered": 23821.78,
+      "wagered": 23825.88,
       "prize": 1000
     },
     {
       "rank": 2,
       "masked": "Do***FX",
       "hash": "cae5a09c79aad57e",
-      "wagered": 19912.47,
+      "wagered": 20073.69,
       "prize": 500
     },
     {
@@ -48,7 +48,7 @@
       "rank": 4,
       "masked": "Fp**ki",
       "hash": "a608284bc05e8567",
-      "wagered": 2515.12,
+      "wagered": 2889.95,
       "prize": 200
     },
     {
@@ -62,7 +62,7 @@
       "rank": 6,
       "masked": "Tx***t7",
       "hash": "3922861439a247fb",
-      "wagered": 1832.69,
+      "wagered": 1834.8,
       "prize": 100
     },
     {
@@ -90,7 +90,7 @@
       "rank": 10,
       "masked": "Ha******y1",
       "hash": "eb8751174c73194c",
-      "wagered": 910.41,
+      "wagered": 910.95,
       "prize": 40
     },
     {
@@ -109,23 +109,23 @@
     },
     {
       "rank": 13,
+      "masked": "ba***a1",
+      "hash": "4fa3b850a795c97e",
+      "wagered": 244.54,
+      "prize": 0
+    },
+    {
+      "rank": 14,
       "masked": "no********le",
       "hash": "d11c5c960be4ab11",
       "wagered": 207.75,
       "prize": 0
     },
     {
-      "rank": 14,
+      "rank": 15,
       "masked": "Da********s1",
       "hash": "4c3b8df0d69ec59f",
       "wagered": 178.06,
-      "prize": 0
-    },
-    {
-      "rank": 15,
-      "masked": "ba***a1",
-      "hash": "4fa3b850a795c97e",
-      "wagered": 170.4,
       "prize": 0
     },
     {
@@ -202,7 +202,7 @@
       "rank": 26,
       "masked": "lh********ps",
       "hash": "4f33638910c7739d",
-      "wagered": 1.27,
+      "wagered": 1.43,
       "prize": 0
     },
     {
