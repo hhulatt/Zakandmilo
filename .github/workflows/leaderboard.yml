@@ -1,8 +1,8 @@
 name: Refresh leaderboard
 
-# Pulls the current cycle's wager totals from Rainbet and commits the snapshot.
-# Netlify watches this branch and redeploys on the resulting push, so this
-# workflow only has to produce the data.
+# Pulls every player's all-time wagered total from Rainbet and commits the snapshot.
+# GitHub Pages rebuilds on every push to this branch, so the data commit this
+# workflow makes is what publishes the refreshed totals.
 
 on:
   # Cron is UTC. Europe/London is UTC+0 in winter and UTC+1 in summer, so both

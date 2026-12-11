@@ -1,12 +1,16 @@
-# Zak & Milo — $2,500 Monthly Rainbet Wager Leaderboard
+# Zak & Milo — Rainbet player totals
 
-One-page site advertising the Zak & Milo Rainbet affiliate code (`ZAKANDMILO`) and the
-$2,500 monthly wager competition. Static HTML/CSS/JS — no build step, no framework.
+One-page site advertising the Zak & Milo Rainbet affiliate code (`ZAKANDMILO`). It
+thanks players and lists every player's **all-time** wagered total, highest first.
+Static HTML/CSS/JS — no build step, no framework.
+
+There is no competition, no prizes and no winnings anywhere on the page or in the
+published data.
 
 ## How it works
 
-`scripts/fetch-leaderboard.mjs` calls Rainbet's affiliate API for the current
-competition cycle, masks every username, and writes `data/leaderboard.json`. The page reads that
+`scripts/fetch-leaderboard.mjs` calls Rainbet's affiliate API for the whole period
+since weighted wager tracking began, masks every username, and writes `data/leaderboard.json`. The page reads that
 static file, so **the API key is never exposed to a browser**. A scheduled GitHub Action
 re-runs the script every midnight UK time and commits the refreshed snapshot, which the
 host picks up and redeploys.
@@ -15,54 +19,47 @@ host picks up and redeploys.
 | --- | --- |
 | Page | `index.html`, `assets/style.css`, `assets/app.js` |
 | Data fetcher | `scripts/fetch-leaderboard.mjs` |
-| Current board | `data/leaderboard.json` |
-| Closed cycles | `data/history/YYYY-MM-13.json`, `data/history/index.json` |
+| Player totals | `data/leaderboard.json` |
 | Data refresh | `.github/workflows/leaderboard.yml` |
-| Host config | `netlify.toml` |
+| Domain / Pages | `CNAME`, `.nojekyll` |
 
 ## Hosting
 
-Live at **https://zakandmilo.com** (Netlify DNS, apex and `www` both pointed at
-Netlify's load balancers).
-
-The repo is private, so the site is served by **Netlify** (free tier, supports
-private repos) rather than GitHub Pages, which needs a public repo on a free
-GitHub plan. GitHub Actions only produces the data; Netlify only serves it.
+Live at **https://zakandmilo.com**, served by **GitHub Pages** (deploy from a
+branch, `/` root) with a GitHub-issued certificate. DNS is at GoDaddy: four apex
+`A` records to GitHub's Pages IPs plus `www` as a `CNAME` to `hhulatt.github.io`.
 
 ```
 midnight cron -> Action fetches Rainbet API -> commits data/leaderboard.json
-              -> Netlify sees the push -> redeploys the site
+              -> Pages rebuilds on the push -> site serves new totals
 ```
+
+`CNAME` and `.nojekyll` at the repo root are what make that work: `CNAME` claims
+the custom domain, `.nojekyll` stops Jekyll dropping underscore paths.
 
 ## Setup
 
 1. **Add the API key.** Repo -> Settings -> Secrets and variables -> Actions ->
    New repository secret, named `RAINBET_API_KEY`. The refresh workflow fails
    loudly without it.
-2. **Connect Netlify.** netlify.com -> Add new site -> Import an existing project
-   -> GitHub -> `hhulatt/Zakandmilo`. Settings come from `netlify.toml`, so leave
-   the build command empty and the publish directory as `.`. Set the production
-   branch to `claude/zakandmilo-rainbet-site-aq6zil`.
+2. **Pages is already enabled.** Settings -> Pages -> Deploy from a branch ->
+   the default branch -> `/ (root)`.
 3. Trigger a first data pull from the Actions tab -> Refresh leaderboard -> Run
-   workflow. Netlify redeploys on the resulting commit.
+   workflow. GitHub Pages rebuilds on the resulting commit.
 
-## Competition rules encoded here
+## How the totals are built
 
-- **Prize pool:** $2,500 across the top 10, defined by `PRIZES` in the fetch script.
-  `[1000, 500, 300, 200, 150, 100, 80, 70, 60, 40]`
-- Cycle boundaries come from `CYCLE_START_DAY` in the fetch script and the
-  matching constant in `assets/app.js`; both must change together.
-- **Period:** a cycle runs from the **13th of one month to the 12th of the next**,
-  resetting at midnight `Europe/London` on the 13th. Cycles deliberately do not
-  align with calendar months. The end day is always the 12th, which exists in
-  every month, so there are no month-length edge cases. The on-page countdown
-  targets the same instant and handles BST/GMT.
-- **Previous winners:** when a cycle closes, the next run fetches its final
-  totals and writes `data/history/<start-date>.json`. Closed totals never change,
-  so an existing archive is never refetched. The section hides itself until at
-  least one cycle has closed.
-- Changing `PRIZES` updates the leaderboard, the prize breakdown, and the search
-  result copy together — the page renders all three from the JSON.
+- **Start date:** `2026-08-14`, the first day with any weighted wager data. Both
+  `2026-08-12` and `2026-08-13` return nothing.
+- **Range ceiling:** the API silently returns an **empty list** for ranges longer
+  than roughly 120 days — no error, just no rows. The all-time window passed that
+  length in December 2026, so the script requests the span in 90-day chunks and
+  merges per player.
+- **Merging is exact:** per-player amounts across adjacent chunks sum to the cent
+  to what a single request for the whole span returns (verified against 242
+  players, $699,272.91, zero discrepancies).
+- The script exits non-zero rather than publish an empty list, so a future change
+  to the range ceiling fails loudly instead of silently emptying the page.
 
 ## Username privacy
 

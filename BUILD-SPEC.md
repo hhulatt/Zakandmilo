@@ -8,6 +8,16 @@ the API's real behaviour, the design decisions and the traps, so a rebuild does
 not have to rediscover them. Anything marked **VERIFIED** was confirmed by
 running it, not assumed.
 
+
+> **Superseded, December 2026.** This spec describes the earlier build: a
+> $2,500 monthly wager competition on 13th-to-12th cycles, with prizes, a
+> countdown and a previous-winners section. All of that has been removed. The
+> site now thanks players and lists every player's all-time wagered total, with
+> no prizes or winnings anywhere. Sections 1-4, 7-8 and 11-15 still describe the
+> current build; sections 5, 6, 9 and 10 cover the cycle and prize machinery
+> that no longer exists. See `README.md` for how the totals are built now,
+> including the API's ~120-day range ceiling and the chunked fetch it forces.
+
 ---
 
 ## 1. Collect these inputs first
