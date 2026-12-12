@@ -3,9 +3,9 @@
   "through": "2026-12-12",
   "timezone": "Europe/London",
   "playerCount": 242,
-  "totalWagered": 699421.49,
-  "cacheUpdatedAt": "2026-12-12 12:15:34",
-  "updatedAt": "2026-12-12T12:15:34.681Z",
+  "totalWagered": 699421.52,
+  "cacheUpdatedAt": "2026-12-12 14:38:03",
+  "updatedAt": "2026-12-12T14:38:03.728Z",
   "entries": [
     {
       "position": 1,
@@ -35,7 +35,7 @@
       "position": 5,
       "masked": "Fp**ki",
       "hash": "a608284bc05e8567",
-      "wagered": 46367.71
+      "wagered": 46367.74
     },
     {
       "position": 6,
