@@ -1,11 +1,11 @@
 {
   "since": "2026-08-14",
-  "through": "2026-12-14",
+  "through": "2026-12-15",
   "timezone": "Europe/London",
   "playerCount": 242,
-  "totalWagered": 700357.17,
-  "cacheUpdatedAt": "2026-12-14 13:49:04",
-  "updatedAt": "2026-12-14T13:49:04.483Z",
+  "totalWagered": 700600.3,
+  "cacheUpdatedAt": "2026-12-15 16:39:22",
+  "updatedAt": "2026-12-15T16:39:22.629Z",
   "entries": [
     {
       "position": 1,
@@ -17,7 +17,7 @@
       "position": 2,
       "masked": "Do***FX",
       "hash": "cae5a09c79aad57e",
-      "wagered": 121442.79
+      "wagered": 121539.28
     },
     {
       "position": 3,
@@ -29,13 +29,13 @@
       "position": 4,
       "masked": "Mo*****04",
       "hash": "3b150715fb4b4163",
-      "wagered": 46596.52
+      "wagered": 46611.9
     },
     {
       "position": 5,
       "masked": "Fp**ki",
       "hash": "a608284bc05e8567",
-      "wagered": 46370.62
+      "wagered": 46374.42
     },
     {
       "position": 6,
@@ -53,7 +53,7 @@
       "position": 8,
       "masked": "Ha******y1",
       "hash": "eb8751174c73194c",
-      "wagered": 14161.09
+      "wagered": 14164.33
     },
     {
       "position": 9,
@@ -107,7 +107,7 @@
       "position": 17,
       "masked": "Tx***t7",
       "hash": "3922861439a247fb",
-      "wagered": 7233.47
+      "wagered": 7242.24
     },
     {
       "position": 18,
@@ -161,7 +161,7 @@
       "position": 26,
       "masked": "ep***r2",
       "hash": "7a6d8604d69d88a5",
-      "wagered": 2717.64
+      "wagered": 2735.13
     },
     {
       "position": 27,
@@ -185,7 +185,7 @@
       "position": 30,
       "masked": "fr******vv",
       "hash": "5fcb4a89e2553dc5",
-      "wagered": 2340.47
+      "wagered": 2352.63
     },
     {
       "position": 31,
@@ -315,15 +315,15 @@
     },
     {
       "position": 52,
-      "masked": "L3*****ks",
-      "hash": "600bbcf6f002c19d",
-      "wagered": 590.45
+      "masked": "Le**jv",
+      "hash": "40c919fd77a80cba",
+      "wagered": 669.84
     },
     {
       "position": 53,
-      "masked": "Le**jv",
-      "hash": "40c919fd77a80cba",
-      "wagered": 584.04
+      "masked": "L3*****ks",
+      "hash": "600bbcf6f002c19d",
+      "wagered": 590.45
     },
     {
       "position": 54,
