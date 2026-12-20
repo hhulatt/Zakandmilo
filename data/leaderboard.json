@@ -1,11 +1,11 @@
 {
   "since": "2026-08-14",
-  "through": "2026-12-19",
+  "through": "2026-12-20",
   "timezone": "Europe/London",
   "playerCount": 241,
-  "totalWagered": 704055.19,
-  "cacheUpdatedAt": "2026-12-19 04:54:05",
-  "updatedAt": "2026-12-19T04:54:05.313Z",
+  "totalWagered": 705729.19,
+  "cacheUpdatedAt": "2026-12-20 01:47:14",
+  "updatedAt": "2026-12-20T01:47:14.817Z",
   "entries": [
     {
       "position": 1,
@@ -21,27 +21,27 @@
     },
     {
       "position": 3,
+      "masked": "Mo*****04",
+      "hash": "3b150715fb4b4163",
+      "wagered": 50713.31
+    },
+    {
+      "position": 4,
       "masked": "ch****sc",
       "hash": "0bef764b320aed7a",
       "wagered": 49343.5
     },
     {
-      "position": 4,
-      "masked": "Mo*****04",
-      "hash": "3b150715fb4b4163",
-      "wagered": 49093.31
-    },
-    {
       "position": 5,
       "masked": "Fp**ki",
       "hash": "a608284bc05e8567",
-      "wagered": 46389.23
+      "wagered": 46389.42
     },
     {
       "position": 6,
       "masked": "Ha******y1",
       "hash": "eb8751174c73194c",
-      "wagered": 15228.42
+      "wagered": 15229
     },
     {
       "position": 7,
@@ -131,7 +131,7 @@
       "position": 21,
       "masked": "de***26",
       "hash": "d16c6e5e0dfe0c16",
-      "wagered": 3542.14
+      "wagered": 3595.18
     },
     {
       "position": 22,
@@ -197,7 +197,7 @@
       "position": 32,
       "masked": "ja****ch",
       "hash": "f2c3e45d72b32129",
-      "wagered": 2176.27
+      "wagered": 2176.45
     },
     {
       "position": 33,
@@ -251,7 +251,7 @@
       "position": 41,
       "masked": "Jb**yy",
       "hash": "97771f4c69f7cca6",
-      "wagered": 1246.45
+      "wagered": 1246.46
     },
     {
       "position": 42,
