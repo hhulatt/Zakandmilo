@@ -1,11 +1,11 @@
 {
   "since": "2026-08-14",
-  "through": "2026-12-24",
+  "through": "2026-12-25",
   "timezone": "Europe/London",
   "playerCount": 242,
-  "totalWagered": 715840.79,
-  "cacheUpdatedAt": "2026-12-24 05:50:52",
-  "updatedAt": "2026-12-24T05:50:52.112Z",
+  "totalWagered": 717075.97,
+  "cacheUpdatedAt": "2026-12-25 02:58:14",
+  "updatedAt": "2026-12-25T02:58:14.131Z",
   "entries": [
     {
       "position": 1,
@@ -17,13 +17,13 @@
       "position": 2,
       "masked": "Do***FX",
       "hash": "cae5a09c79aad57e",
-      "wagered": 123935.32
+      "wagered": 123939.76
     },
     {
       "position": 3,
       "masked": "Mo*****04",
       "hash": "3b150715fb4b4163",
-      "wagered": 54835.64
+      "wagered": 54851.62
     },
     {
       "position": 4,
@@ -35,13 +35,13 @@
       "position": 5,
       "masked": "Fp**ki",
       "hash": "a608284bc05e8567",
-      "wagered": 47961.6
+      "wagered": 48077.05
     },
     {
       "position": 6,
       "masked": "Ha******y1",
       "hash": "eb8751174c73194c",
-      "wagered": 16351.97
+      "wagered": 16640.08
     },
     {
       "position": 7,
@@ -155,7 +155,7 @@
       "position": 25,
       "masked": "sx******00",
       "hash": "3d4e1e784992134d",
-      "wagered": 3013.51
+      "wagered": 3219.76
     },
     {
       "position": 26,
@@ -179,7 +179,7 @@
       "position": 29,
       "masked": "yu*****ps",
       "hash": "52c4c96639e7eaac",
-      "wagered": 2583.85
+      "wagered": 2583.91
     },
     {
       "position": 30,
@@ -195,39 +195,39 @@
     },
     {
       "position": 32,
+      "masked": "Cu*****01",
+      "hash": "07d9c9d80970d55d",
+      "wagered": 2238.75
+    },
+    {
+      "position": 33,
       "masked": "Sh******07",
       "hash": "2c3130a9e5932fa4",
       "wagered": 2235.89
     },
     {
-      "position": 33,
+      "position": 34,
       "masked": "ja****ch",
       "hash": "f2c3e45d72b32129",
       "wagered": 2176.45
     },
     {
-      "position": 34,
+      "position": 35,
       "masked": "Si******st",
       "hash": "9a6bccfd4ebc725a",
       "wagered": 2010.61
     },
     {
-      "position": 35,
+      "position": 36,
       "masked": "je*****25",
       "hash": "0327b0b36c1fb8f2",
       "wagered": 2001.03
     },
     {
-      "position": 36,
+      "position": 37,
       "masked": "el*******lz",
       "hash": "d74f92f78b22a302",
       "wagered": 1726.07
-    },
-    {
-      "position": 37,
-      "masked": "Cu*****01",
-      "hash": "07d9c9d80970d55d",
-      "wagered": 1676.94
     },
     {
       "position": 38,
@@ -263,7 +263,7 @@
       "position": 43,
       "masked": "h**r",
       "hash": "ebf4379d90360d31",
-      "wagered": 1013.19
+      "wagered": 1056.09
     },
     {
       "position": 44,
@@ -425,7 +425,7 @@
       "position": 70,
       "masked": "s***6",
       "hash": "750f1100b421a5bf",
-      "wagered": 266.52
+      "wagered": 266.72
     },
     {
       "position": 71,
