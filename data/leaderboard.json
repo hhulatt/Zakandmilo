@@ -3,9 +3,9 @@
   "through": "2026-12-25",
   "timezone": "Europe/London",
   "playerCount": 242,
-  "totalWagered": 717075.97,
-  "cacheUpdatedAt": "2026-12-25 02:58:14",
-  "updatedAt": "2026-12-25T02:58:14.131Z",
+  "totalWagered": 717077.26,
+  "cacheUpdatedAt": "2026-12-25 05:41:43",
+  "updatedAt": "2026-12-25T05:41:43.441Z",
   "entries": [
     {
       "position": 1,
@@ -41,7 +41,7 @@
       "position": 6,
       "masked": "Ha******y1",
       "hash": "eb8751174c73194c",
-      "wagered": 16640.08
+      "wagered": 16640.98
     },
     {
       "position": 7,
@@ -179,7 +179,7 @@
       "position": 29,
       "masked": "yu*****ps",
       "hash": "52c4c96639e7eaac",
-      "wagered": 2583.91
+      "wagered": 2584.06
     },
     {
       "position": 30,
@@ -311,7 +311,7 @@
       "position": 51,
       "masked": "E***l",
       "hash": "e30fab4cd94a1e29",
-      "wagered": 681.59
+      "wagered": 681.83
     },
     {
       "position": 52,
