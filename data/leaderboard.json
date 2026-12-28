@@ -1,11 +1,11 @@
 {
   "since": "2026-08-14",
-  "through": "2026-12-27",
+  "through": "2026-12-28",
   "timezone": "Europe/London",
   "playerCount": 242,
-  "totalWagered": 721924.08,
-  "cacheUpdatedAt": "2026-12-27 05:28:06",
-  "updatedAt": "2026-12-27T05:28:06.280Z",
+  "totalWagered": 722429.45,
+  "cacheUpdatedAt": "2026-12-28 02:45:12",
+  "updatedAt": "2026-12-28T02:45:12.832Z",
   "entries": [
     {
       "position": 1,
@@ -17,7 +17,7 @@
       "position": 2,
       "masked": "Do***FX",
       "hash": "cae5a09c79aad57e",
-      "wagered": 123997.15
+      "wagered": 123998.34
     },
     {
       "position": 3,
@@ -35,13 +35,13 @@
       "position": 5,
       "masked": "Fp**ki",
       "hash": "a608284bc05e8567",
-      "wagered": 48214.91
+      "wagered": 48220.34
     },
     {
       "position": 6,
       "masked": "Ha******y1",
       "hash": "eb8751174c73194c",
-      "wagered": 19020.42
+      "wagered": 19022.42
     },
     {
       "position": 7,
@@ -131,7 +131,7 @@
       "position": 21,
       "masked": "de***26",
       "hash": "d16c6e5e0dfe0c16",
-      "wagered": 3622.31
+      "wagered": 3622.8
     },
     {
       "position": 22,
@@ -159,27 +159,27 @@
     },
     {
       "position": 26,
+      "masked": "yu*****ps",
+      "hash": "52c4c96639e7eaac",
+      "wagered": 3064.97
+    },
+    {
+      "position": 27,
       "masked": "ep***r2",
       "hash": "7a6d8604d69d88a5",
       "wagered": 2744.53
     },
     {
-      "position": 27,
+      "position": 28,
       "masked": "lh********ps",
       "hash": "4f33638910c7739d",
       "wagered": 2702.7
     },
     {
-      "position": 28,
+      "position": 29,
       "masked": "cr*****ss",
       "hash": "ab761607cd918619",
       "wagered": 2641.1
-    },
-    {
-      "position": 29,
-      "masked": "yu*****ps",
-      "hash": "52c4c96639e7eaac",
-      "wagered": 2590.08
     },
     {
       "position": 30,
@@ -311,7 +311,7 @@
       "position": 51,
       "masked": "ba***a1",
       "hash": "4fa3b850a795c97e",
-      "wagered": 744.01
+      "wagered": 765.38
     },
     {
       "position": 52,
